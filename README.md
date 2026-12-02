@@ -1,6 +1,6 @@
 # Experiment 9 — News Article Multiclass Classification
 
-**CNLP mini-project | Pranjal Seluriyal (5001222853) and Isha (500119683)**
+**CNLP mini-project | Pranjal Seluriyal (500122853) and Isha (500119683)**
 
 ## Dataset
 
